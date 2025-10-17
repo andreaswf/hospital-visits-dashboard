@@ -1,0 +1,126 @@
+body {
+    background-color: #f0f3f6;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+}
+
+.sticky-wrapper {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background-color: #ffffff;
+    padding: 5px 5px 2px 15px;
+    width: auto;
+    max-width: 100%;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    box-shadow: 0 4px 6px rgba(70, 84, 195, 0.4);
+    border-radius: 6px;
+}
+
+.header {
+    color: #405B6B;
+    text-align: center;
+    margin: 10px 0px 0px 0px;
+    font-size: 40px;
+}
+
+.controls-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    gap: 15px;
+    margin-top: 0px;
+}
+
+.dropdown-container {
+    flex: 1;
+    min-width: 30%;
+    max-width: 40%;
+    padding: 8px;
+    margin: 10px 0px 20px 0px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 6px rgba(70, 84, 195, 0.4);
+    border-radius: 6px;
+}
+
+.radio-items {
+    flex: 1;
+    min-width: 100%;
+    max-width: 100%;
+    padding: 10px;
+    margin: 10px 0px 20px 0px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 6px rgba(70, 84, 195, 0.4);
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+.radio-items input[type="radio"] {
+    cursor: pointer;
+}
+
+#reset_button {
+    flex: 1;
+    padding: 10px 20px;
+    margin: 0px 20px 10px 6px;
+    background-color: #d82d13;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    cursor: pointer;
+}
+
+.graph-section {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: stretch;
+    width: 100%;
+    height: 100%;
+    gap: 15px;
+    box-sizing: border-box;
+}
+
+.info-container {
+    flex: 1;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(70, 84, 195, 0.4);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    line-height: 2;
+}
+
+.header-bold {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.subheader-bold {
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.graph-container {
+    flex: 2;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(70, 84, 195, 0.4);
+    overflow: hidden;
+}
+
+.lower-graph {
+    flex: 1;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(70, 84, 195, 0.4);
+    overflow: hidden;
+}

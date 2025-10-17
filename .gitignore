@@ -1,0 +1,39 @@
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter notebook checkpoints (if any)
+.ipynb_checkpoints/
+
+# Environment and configuration files
+.env
+*.env
+
+# CSV or data files (keep large local datasets out of GitHub)
+*.csv
+*.xlsx
+*.xls
+
+# GeoJSON or other heavy data
+*.json
+
+# OS and IDE-specific files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Build or temp files
+dist/
+build/
+*.egg-info/
