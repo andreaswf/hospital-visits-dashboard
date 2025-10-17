@@ -17,7 +17,7 @@ Users can:
 
 The dashboard combines data analysis with dynamic visualizations built using Dash, Plotly, and Pandas to present an accessible overview of healthcare capacity and performance across Denmark.
 
-
+This project was made in collaboration with Sofie Biel Christensen
 
 <p align="center">
   <img src="images/ex1.png" alt="Example 1" width="800"><br>
